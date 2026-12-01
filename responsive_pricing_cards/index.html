@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Responsive SaaS pricing cards with monthly and yearly billing.">
+  <title>Planora | Simple Pricing</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <span class="eyebrow">SIMPLE, TRANSPARENT PRICING</span>
+      <h1>Plans that grow <span>with you.</span></h1>
+      <p>Everything you need to work smarter, collaborate better, and achieve more.</p>
+
+      <div class="billing-control" aria-label="Choose billing period">
+        <button id="monthly-label" class="billing-label selected" type="button" aria-pressed="true">Monthly</button>
+        <button id="billing-toggle" class="switch" type="button" role="switch"
+          aria-checked="false" aria-label="Toggle yearly billing">
+          <span class="switch-knob"></span>
+        </button>
+        <button id="yearly-label" class="billing-label" type="button" aria-pressed="false">Yearly</button>
+        <span class="save-pill">Save 20%</span>
+      </div>
+    </header>
+
+    <section class="pricing-grid" aria-label="Pricing plans">
+      <article class="price-card">
+        <div class="plan-top">
+          <div class="plan-icon starter-icon">✦</div>
+          <h2>Starter</h2>
+          <p class="plan-description">For individuals getting started with better workflows.</p>
+        </div>
+        <div class="price">
+          <span class="currency">₹</span><span class="amount" data-monthly="0" data-yearly="0">0</span>
+          <span class="period">/ month</span>
+        </div>
+        <p class="billing-note">Free forever</p>
+        <button class="plan-button secondary-button" type="button" data-plan="Starter" aria-pressed="false">Get started</button>
+        <div class="feature-heading">WHAT'S INCLUDED</div>
+        <ul class="features">
+          <li><span>✓</span> Up to 3 projects</li>
+          <li><span>✓</span> Basic task management</li>
+          <li><span>✓</span> 1 GB cloud storage</li>
+          <li><span>✓</span> Community support</li>
+        </ul>
+      </article>
+
+      <article class="price-card popular-card">
+        <div class="ribbon popular-ribbon">MOST POPULAR</div>
+        <div class="plan-top">
+          <div class="plan-icon pro-icon">✧</div>
+          <h2>Professional</h2>
+          <p class="plan-description">For growing teams ready to do their best work.</p>
+        </div>
+        <div class="price">
+          <span class="currency">₹</span><span class="amount" data-monthly="799" data-yearly="639">799</span>
+          <span class="period">/ month</span>
+        </div>
+        <p class="billing-note" data-note-monthly="Billed monthly" data-note-yearly="₹7,670 billed yearly">Billed monthly</p>
+        <button class="plan-button primary-button" type="button" data-plan="Professional" aria-pressed="false">Start free trial <span>→</span></button>
+        <div class="feature-heading">EVERYTHING IN STARTER, PLUS</div>
+        <ul class="features">
+          <li><span>✓</span> Unlimited projects</li>
+          <li><span>✓</span> Advanced analytics</li>
+          <li><span>✓</span> 50 GB cloud storage</li>
+          <li><span>✓</span> Priority email support</li>
+          <li><span>✓</span> Team collaboration</li>
+        </ul>
+      </article>
+
+      <article class="price-card">
+        <div class="ribbon value-ribbon">BEST VALUE</div>
+        <div class="plan-top">
+          <div class="plan-icon business-icon">◆</div>
+          <h2>Business</h2>
+          <p class="plan-description">For established teams that need more power and control.</p>
+        </div>
+        <div class="price">
+          <span class="currency">₹</span><span class="amount" data-monthly="1499" data-yearly="1199">1,499</span>
+          <span class="period">/ month</span>
+        </div>
+        <p class="billing-note" data-note-monthly="Billed monthly" data-note-yearly="₹14,390 billed yearly">Billed monthly</p>
+        <button class="plan-button secondary-button" type="button" data-plan="Business" aria-pressed="false">Choose Business</button>
+        <div class="feature-heading">EVERYTHING IN PRO, PLUS</div>
+        <ul class="features">
+          <li><span>✓</span> Unlimited team members</li>
+          <li><span>✓</span> 500 GB cloud storage</li>
+          <li><span>✓</span> Advanced permissions</li>
+          <li><span>✓</span> Dedicated support</li>
+          <li><span>✓</span> Custom integrations</li>
+        </ul>
+      </article>
+    </section>
+
+    <p class="selection-status" role="status" aria-live="polite"></p>
+    <p class="footnote" id="get-started">All plans include secure cloud access. Prices shown in INR. Yearly prices are billed annually.</p>
+    <footer>© 2026 Planora. Built for teams that make things happen.</footer>
+  </main>
+</body>
+</html>
